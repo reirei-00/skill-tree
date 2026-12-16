@@ -6,7 +6,7 @@ A growing set of [Claude Code](https://claude.com/claude-code) skills. Each fold
 
 | Skill | What it does |
 | --- | --- |
-| [readable-prose](readable-prose/SKILL.md) | Writes or revises prose so people can read it on the first pass. It avoids the seven constructions that make AI-generated text hard to process. |
+| [readable-prose](readable-prose/SKILL.md) | Writes or revises prose, including technical documentation, so people can read it on the first pass. It avoids the seven constructions that make AI-generated text hard to process. |
 
 ## Install
 
@@ -26,7 +26,7 @@ Or copy a single skill folder into `~/.claude/skills/` (personal) or `.claude/sk
 
 ## Credits
 
-`readable-prose` is based on Thomas Hikaru Clark, Matias B. Martin and Kyle Mahowald (2026), [Why is AI-generated language so hard to understand?](https://arxiv.org/abs/2610.29162) The short "Bad" examples in that skill are quoted from model output reported in the paper.
+`readable-prose` is based on Thomas Hikaru Clark, Matias B. Martin and Kyle Mahowald (2026), [Why is AI-generated language so hard to understand?](https://arxiv.org/abs/2610.29162) Examples marked *(paper)* in that skill are the authors' own illustrations from the paper; the other examples were written for the skill.
 
 ## License
 
