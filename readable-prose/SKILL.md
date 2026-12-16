@@ -29,7 +29,7 @@ Each pattern below was measured in the paper. The examples are quoted from model
 
 5. **Object relative clauses, especially without "that"/"which"** (reduced ORCs).
    - Bad: "a first name he'd never hear anyone use"
-   - Fix: prefer a subject relative or split the sentence; if you keep the object relative, keep the relativizer ("a name that he never heard anyone use"). Models skip the optional "that"; people often keep it.
+   - Fix: prefer a subject relative or split the sentence; if you keep the object relative, keep the relativizer ("a name that he would never hear anyone use"). Models skip the optional "that"; people often keep it.
 
 6. **Long dependencies** (words that belong together sit far apart: subject far from its verb, verb far from its object, long material before the main verb).
    - Bad: "A cat who can always get up and away is a much calmer cat."
@@ -53,7 +53,9 @@ Each pattern below was measured in the paper. The examples are quoted from model
 - Can a "thing" in subject position really do that verb? If not, pattern 2.
 - Any noun used as a verb that you wouldn't find in a dictionary? Pattern 3.
 - Any run of three or more nouns? Pattern 4.
+- Any object relative clause without "that" or "which" ("the book she read")? Add the relativizer or rephrase. Pattern 5.
 - Is the subject more than ~8 words away from its verb? Pattern 6.
+- Did you cut "that", "the", "of" or a connective only to save words? Put it back. Pattern 7.
 
 ## Scope and limits
 
